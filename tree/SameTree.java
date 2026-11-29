@@ -15,15 +15,19 @@
  */
 class Solution {
     public boolean isSameTree(TreeNode p, TreeNode q) {
-        return checkTree(p, q);
+        //DFS, time O(n), space O(h)
+        //재귀
+        return isSame(p, q);
     }
 
-    public boolean checkTree(TreeNode p, TreeNode q) {
+    public boolean isSame(TreeNode p, TreeNode q) {
         //termination
         if (p == null && q == null) return true;
         if (p == null || q == null) return false;
         if (p.val != q.val) return false;
+        // root left right
 
-        return (checkTree(p.left, q.left) && checkTree(p.right, q.right));
+        return (isSame(p.left, q.left) && isSame(p.right, q.right));
     }
+
 }
