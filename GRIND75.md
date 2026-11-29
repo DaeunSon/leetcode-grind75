@@ -70,7 +70,7 @@
 <summary>05 투 포인터, 슬라이딩 윈도우 · 5문제</summary>
 
 - [x] [3Sum](https://leetcode.com/problems/3sum/) · [메모](two-pointers/ThreeSum.md)
-- [x] [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) · [메모](two-pointers/ContainerWithMostWater.md) (재풀이 필요)
+- [x] [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) · [메모](two-pointers/ContainerWithMostWater.md)
 - [ ] [Find All Anagrams in a String](https://leetcode.com/problems/find-all-anagrams-in-a-string/)
 - [ ] [Minimum Window Substring](https://leetcode.com/problems/minimum-window-substring/)
 - [ ] [Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/)
