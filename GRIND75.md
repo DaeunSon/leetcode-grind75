@@ -3,7 +3,7 @@
 공부한 주제 기준으로 **지금 풀 수 있는 문제**와 **나중에 풀 문제**를 나눈 목록이다.
 
 - 기준 시점: `algorithm-notes`의 00 시간복잡도 ~ 06 구현/시뮬레이션까지 공부함 (07 재귀 공부 중, 2026-11-09)
-- 진행: 완료 31 / 75, 지금 풀 수 있음 21
+- 진행: 완료 32 / 75, 지금 풀 수 있음 21
 
 ## 쓰는 방법
 
@@ -102,7 +102,7 @@
 - [ ] [01 Matrix](https://leetcode.com/problems/01-matrix/)
 - [ ] [Rotting Oranges](https://leetcode.com/problems/rotting-oranges/)
 - [x] [Binary Tree Level Order Traversal](https://leetcode.com/problems/binary-tree-level-order-traversal/)
-- [ ] [Binary Tree Right Side View](https://leetcode.com/problems/binary-tree-right-side-view/)
+- [x] [Binary Tree Right Side View](https://leetcode.com/problems/binary-tree-right-side-view/) · [메모](tree/BinaryTreeRightSideView.md) (재풀이 필요)
 - [ ] [Word Ladder](https://leetcode.com/problems/word-ladder/)
 - [ ] [Clone Graph](https://leetcode.com/problems/clone-graph/)
 - [ ] [Accounts Merge](https://leetcode.com/problems/accounts-merge/)
