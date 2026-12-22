@@ -3,7 +3,7 @@
 공부한 주제 기준으로 **지금 풀 수 있는 문제**와 **나중에 풀 문제**를 나눈 목록이다.
 
 - 기준 시점: `algorithm-notes`의 00 시간복잡도 ~ 06 구현/시뮬레이션까지 공부함 (07 재귀 공부 중, 2026-11-09)
-- 진행: 완료 32 / 75, 지금 풀 수 있음 21
+- 진행: 완료 33 / 75, 지금 풀 수 있음 21
 
 ## 쓰는 방법
 
@@ -87,7 +87,7 @@
 - [x] [Validate Binary Search Tree](https://leetcode.com/problems/validate-binary-search-tree/) · [메모](tree/ValidateBinarySearchTree.md) (재풀이 필요)
 - [x] [Lowest Common Ancestor of a Binary Search Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/) · [메모](tree/LowestCommonAncestorOfABinarySearchTree.md) (재풀이 필요)
 - [ ] [Lowest Common Ancestor of a Binary Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/)
-- [ ] [Kth Smallest Element in a BST](https://leetcode.com/problems/kth-smallest-element-in-a-bst/)
+- [x] [Kth Smallest Element in a BST](https://leetcode.com/problems/kth-smallest-element-in-a-bst/) · [메모](tree/KthSmallestElementInABst.md) (재풀이 필요)
 - [ ] [Construct Binary Tree from Preorder and Inorder Traversal](https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/)
 - [ ] [Serialize and Deserialize Binary Tree](https://leetcode.com/problems/serialize-and-deserialize-binary-tree/)
 - [ ] [Implement Trie (Prefix Tree)](https://leetcode.com/problems/implement-trie-prefix-tree/)
